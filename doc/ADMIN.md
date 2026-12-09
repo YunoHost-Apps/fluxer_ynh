@@ -3,7 +3,7 @@
 Get the setup token via SSH, then open <https://__DOMAIN__> to create the first admin account:
 
 ```bash
-sudo -u __APP__ __INSTALL_DIR__/bin/fluxerd setup-token --config __INSTALL_DIR__/fluxer.env
+sudo __INSTALL_DIR__/bin/fluxerd setup-token --config __INSTALL_DIR__/fluxer.env
 ```
 
 ### Configuration

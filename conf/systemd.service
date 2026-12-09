@@ -9,7 +9,7 @@ NotifyAccess=main
 User=__APP__
 Group=__APP__
 Environment=FLUXER_DATA_DIR=__DATA_DIR__
-ExecStart=__INSTALL_DIR__/bin/fluxerd run --config __INSTALL_DIR__/fluxer.env
+ExecStart=/usr/bin/env -u INVOCATION_ID __INSTALL_DIR__/bin/fluxerd run --config __INSTALL_DIR__/fluxer.env
 ExecReload=/bin/kill -HUP $MAINPID
 Restart=on-failure
 RestartSec=5
