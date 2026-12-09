@@ -76,7 +76,7 @@ ram.runtime = "1500M"
     livekit_udp.exposed = "UDP"
 
     [resources.apt]
-    packages = "ca-certificates, libjemalloc2, libatomic1, libstdc++6, libgcc-s1, zlib1g, liblzma5, libbz2-1.0, libtinfo6, fonts-dejavu-core, zstd"
+    packages = "ca-certificates, libjemalloc2, libatomic1, libstdc++6, libgcc-s1, zlib1g, liblzma5, libbz2-1.0, libtinfo6, fonts-dejavu-core, postgresql, zstd"
 
     [resources.database]
     type = "postgresql"
