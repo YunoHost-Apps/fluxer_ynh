@@ -1,7 +1,9 @@
-This is a dummy disclaimer to display after the install
+To create the first admin account, get the setup token via SSH:
 
-The app url is <https://__DOMAIN____PATH__>
+```bash
+sudo -u __APP__ __INSTALL_DIR__/bin/fluxerd setup-token --config __INSTALL_DIR__/fluxer.env
+```
 
-The app install dir is `__INSTALL_DIR__`
+Then open <https://__DOMAIN__> and follow the setup wizard.
 
-The app id is `__ID__`
+For voice and video calls behind a router, forward TCP `__PORT_LIVEKIT_TCP__` and UDP `__PORT_LIVEKIT_UDP__`.
