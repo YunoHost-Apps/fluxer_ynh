@@ -18,6 +18,10 @@ Free and open source instant messaging and VoIP chat platform
 <a href="https://github.com/YunoHost-Apps/fluxer_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
 </div>
 
+
+## Screenshots
+![Screenshot of Fluxer](./doc/screenshots/fluxer.png)
+
 ## 📦 Developer info
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/fluxer)](https://ci-apps.yunohost.org/ci/apps/fluxer/)

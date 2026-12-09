@@ -3,7 +3,7 @@
 Récupérez le jeton d'installation via SSH, puis ouvrez <https://__DOMAIN__> pour créer le premier compte administrateur :
 
 ```bash
-sudo -u __APP__ __INSTALL_DIR__/bin/fluxerd setup-token --config __INSTALL_DIR__/fluxer.env
+sudo __INSTALL_DIR__/bin/fluxerd setup-token --config __INSTALL_DIR__/fluxer.env
 ```
 
 ### Configuration
