@@ -58,7 +58,6 @@ ram.runtime = "1500M"
     autoupdate.asset.arm64 = "^fluxer-.*-linux-arm64\\.tar\\.zst$"
 
     [resources.system_user]
-    allow_email = true
 
     [resources.install_dir]
 
@@ -76,7 +75,7 @@ ram.runtime = "1500M"
     livekit_udp.exposed = "UDP"
 
     [resources.apt]
-    packages = "ca-certificates, libjemalloc2, libatomic1, libstdc++6, libgcc-s1, zlib1g, liblzma5, libbz2-1.0, libtinfo6, fonts-dejavu-core, zstd"
+    packages = "ca-certificates, libjemalloc2, libatomic1, libstdc++6, libgcc-s1, zlib1g, liblzma5, libbz2-1.0, libtinfo6, fonts-dejavu-core, postgresql, zstd"
 
     [resources.database]
     type = "postgresql"
