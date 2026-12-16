@@ -22,6 +22,8 @@ ynh_config_change_url_nginx
 #=================================================
 ynh_script_progression "Updating $app's configuration..."
 
+fluxer_detect_psql_port
+
 ynh_config_add --template="fluxer.env" --destination="$install_dir/fluxer.env"
 chmod 400 "$install_dir/fluxer.env"
 chown "$app:$app" "$install_dir/fluxer.env"
