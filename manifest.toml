@@ -7,7 +7,7 @@ name = "Fluxer"
 description.en = "Free and open source instant messaging and VoIP chat platform"
 description.fr = "Plateforme libre et open source de messagerie instantanée et de chat vocal/vidéo (VoIP)"
 
-version = "2026.1215.203449~ynh1"
+version = "2026.1218.221741~ynh1"
 
 maintainers = ["kay0u"]
 
@@ -46,10 +46,10 @@ ram.runtime = "1500M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/fluxerapp/fluxer/releases/download/fluxer-release%402026.1215.203449/fluxer-2026.1215.203449-linux-amd64.tar.zst"
-    amd64.sha256 = "09d3a56706278161d795b3b7b00f8a80137cf31d76c336ab711eaa1f1450a245"
-    arm64.url = "https://github.com/fluxerapp/fluxer/releases/download/fluxer-release%402026.1215.203449/fluxer-2026.1215.203449-linux-arm64.tar.zst"
-    arm64.sha256 = "55669e39dc6053a9a6785e3bdeaaf0d0e791d131628424670bda2ba45cb72087"
+    amd64.url = "https://github.com/fluxerapp/fluxer/releases/download/fluxer-release%402026.1218.221741/fluxer-2026.1218.221741-linux-amd64.tar.zst"
+    amd64.sha256 = "1b202b52ec9728de7a7457e2112e19f358523afb3772754c1bfb2447d24e452c"
+    arm64.url = "https://github.com/fluxerapp/fluxer/releases/download/fluxer-release%402026.1218.221741/fluxer-2026.1218.221741-linux-arm64.tar.zst"
+    arm64.sha256 = "dad699d98088214e4822f6b4bb7be506e530c9b9076c1011d860b7760f841069"
     in_subdir = false
 
     autoupdate.strategy = "latest_github_release"
